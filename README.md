@@ -89,8 +89,8 @@ A screen recording with Wi-Fi switched off is in `docs/demo_offline.mp4` (or: `<
 **Requirements:** Python 3.10+, about 7 GB free RAM for CPU inference. No GPU needed.
 
 ```bash
-git clone <your-repo-url> defence-slm-assistant
-cd defence-slm-assistant
+git clone https://github.com/nitin864/defence-slm  
+cd defence-slm
 python -m venv .venv && source .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
