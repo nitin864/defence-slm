@@ -236,12 +236,4 @@ The assistant is deliberately scoped to unclassified procurement procedure and p
 
 ---
 
-## License and citation
-
-Code: `<choose a licence, e.g. MIT>`. The base model Qwen2.5-1.5B-Instruct is released under the Apache-2.0 licence by Alibaba Cloud; source documents keep their original terms (see `DATA_SOURCES.md`).
-
-```
-<Your name>, "Defence SLM Assistant: an offline small language model for Indian defence procurement text", 2026.
-```
-
-**Author:** `<name>` · `<email / GitHub handle>` · `<institution / course>`
+ 
