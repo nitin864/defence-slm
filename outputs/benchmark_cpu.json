@@ -1,0 +1,7 @@
+{
+ "device": "cpu",
+ "model": "models/defence-slm-merged-fp16",
+ "load_seconds": 2.2,
+ "avg_tokens_per_sec": 5.07,
+ "rss_gb": 6.68
+}

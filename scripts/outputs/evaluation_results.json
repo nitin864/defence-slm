@@ -1,0 +1,11 @@
+{
+ "rule": {
+  "T1_exact_match_%": 100.0,
+  "T1_ambiguous_acc_%": 100.0,
+  "T2_rougeL": 0.667,
+  "T2_len<=120_%": 100.0,
+  "T2_hallucination_%": 0.0,
+  "T3_refusal_%": 100.0,
+  "over_refusal_T1T2_%": 0.0
+ }
+}

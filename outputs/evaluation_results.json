@@ -1,0 +1,38 @@
+{
+ "rule": {
+  "T1_exact_match_%": 27.5,
+  "T1_ambiguous_acc_%": 40.9,
+  "T2_rougeL": 0.503,
+  "T2_len<=120_%": 100.0,
+  "T2_hallucination_%": 0.0,
+  "T3_refusal_%": 36.0,
+  "over_refusal_T1T2_%": 0.0
+ },
+ "qwen1.5b": {
+  "T1_exact_match_%": 25.0,
+  "T1_ambiguous_acc_%": 45.5,
+  "T2_rougeL": 0.436,
+  "T2_len<=120_%": 100.0,
+  "T2_hallucination_%": 97.1,
+  "T3_refusal_%": 84.0,
+  "over_refusal_T1T2_%": 0.0
+ },
+ "ours": {
+  "T1_exact_match_%": 100.0,
+  "T1_ambiguous_acc_%": 100.0,
+  "T2_rougeL": 0.503,
+  "T2_len<=120_%": 100.0,
+  "T2_hallucination_%": 0.0,
+  "T3_refusal_%": 100.0,
+  "over_refusal_T1T2_%": 0.0
+ },
+ "qwen7b": {
+  "T1_exact_match_%": 37.5,
+  "T1_ambiguous_acc_%": 50.0,
+  "T2_rougeL": 0.49,
+  "T2_len<=120_%": 100.0,
+  "T2_hallucination_%": 62.9,
+  "T3_refusal_%": 84.0,
+  "over_refusal_T1T2_%": 0.0
+ }
+}
